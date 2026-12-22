@@ -14,6 +14,7 @@
 <meta property="og:locale" content="id_ID">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f4f5ef">
+<link rel="preload" as="image" href="assets/images/foto-halaman-depan.jpg">
 <link rel="stylesheet" href="style.css">
 </head>
 
@@ -29,7 +30,7 @@
      Ganti isinya di data: 1. SAMPUL
      ========================================================== -->
 <header class="cover" id="cover" aria-label="Sampul undangan">
-  <img class="cover__photo" id="coverPhoto" alt="" fetchpriority="high">
+  <img class="cover__photo" id="coverPhoto" decoding="async" alt="" fetchpriority="high">
   <div class="cover__shade"></div>
   <div class="ronce ronce--cover-l" data-ronce="2" aria-hidden="true"></div>
   <div class="ronce ronce--cover" data-ronce="2" aria-hidden="true"></div>
@@ -67,7 +68,7 @@
     <p class="intro__greet" data-text="intro.greeting"></p>
     <h2 class="intro__headline" data-text="intro.headline" tabindex="-1"></h2>
     <figure class="frame frame--arch">
-      <img class="reveal" data-img="intro.photo" alt="Foto kedua mempelai" loading="lazy">
+      <img class="reveal" data-img="intro.photo" alt="Foto kedua mempelai" decoding="async" loading="lazy">
     </figure>
     <p class="intro__stamp" data-date="stack"></p>
     <p class="intro__names" data-names></p>
