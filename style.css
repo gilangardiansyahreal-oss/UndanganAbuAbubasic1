@@ -280,3 +280,19 @@ ol,ul{list-style:none}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .js-anim .reveal{opacity:1;transform:none}
 }
+
+
+/* ===== PEMANIS TAMPILAN ===== */
+html{scroll-behavior:smooth}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3{text-wrap:balance}
+p{text-wrap:pretty}
+.frame img{box-shadow:0 18px 40px -18px rgba(28,42,35,.45);border-radius:14px;background:var(--kabut)}
+.frame--arch img{border-radius:200px 200px 14px 14px}
+.chapter .frame img{border:6px solid #fff}
+.shot{border-radius:12px;overflow:hidden;box-shadow:0 10px 24px -14px rgba(28,42,35,.5)}
+.lightbox img{border-radius:10px}
+button,a{transition:transform .2s,opacity .2s}
+button:active{transform:scale(.97)}
+:focus-visible{outline:2px solid var(--cempaka);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
