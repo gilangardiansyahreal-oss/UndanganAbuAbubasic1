@@ -2,7 +2,7 @@
 // waktuAcara: tahun-bulan-tanggal T jam (WIB), dipakai hitung mundur.
 const DATA = {
   "pria": {
-    "nama": "Rizky Pratama",
+    "nama": "Rnnnnnn",
     "panggilan": "Rizky",
     "orangTua": "Putra dari\nBapak Ahmad & Ibu Siti",
     "foto": "mpllakilaki.jpg"
