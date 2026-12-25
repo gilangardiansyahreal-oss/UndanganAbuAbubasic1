@@ -63,7 +63,7 @@ const DATA = {
       "galeri5.jpg",
       "galeri6.jpg"
     ],
-    "banner": "gilangard.jpg"
+    "banner": "kostol.jpg"
   },
   "musik": "cintaku.mp3",
   "nomorWA": "",
