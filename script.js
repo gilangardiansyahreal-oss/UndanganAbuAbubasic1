@@ -2,7 +2,7 @@
 // waktuAcara: tahun-bulan-tanggal T jam (WIB), dipakai hitung mundur.
 const DATA = {
   // FOTO HALAMAN UTAMA: tulis nama file fotomu di sini
-  "fotoHalamanUtama": "sampul.jpg",
+  "fotoHalamanUtama": "bab1.jpg",
 
   "pria": {
     "nama": "Rizky Pratama",
