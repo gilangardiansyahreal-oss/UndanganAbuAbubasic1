@@ -33,16 +33,16 @@ const DATA = {
   },
   "hadiah": [
     {
-      "nama": "BCA",
+      "nama": "kostool",
       "nomor": "1234 5678 90",
       "pemilik": "a.n. Rizky Pratama",
-      "gambar": ""
+      "gambar": "bab1.jpg"
     },
     {
       "nama": "BRI",
       "nomor": "9876 5432 10",
       "pemilik": "a.n. Fitria Anggraini",
-      "gambar": ""
+      "gambar": "bab8.jpg"
     },
     {
       "nama": "Kirim Kado",
